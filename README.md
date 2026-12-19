@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Buket 👋
 
-<!--
-**buketp/buketp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Frontend Developer from Türkiye. I build web apps with **React** and I'm learning **React Native** for mobile. I'm especially interested in adding AI features to apps.
 
-Here are some ideas to get you started:
+- 🎓 Computer Engineering, Düzce University (2025)
+- 🌱 Currently learning: React, React Native (Expo)
+- 💼 Open to junior frontend roles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+**Frontend:** React, JavaScript, Tailwind CSS, HTML, CSS
+
+**Mobile:** React Native (learning), Flutter (basics)
+
+**Backend & databases:** Node.js, Express, PostgreSQL, MS SQL, C# / .NET (internship experience)
+
+**Tools:** Git, GitHub, Figma, VS Code
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/buket-polat/)
